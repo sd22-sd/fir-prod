@@ -4,7 +4,7 @@ import os
 from copy import deepcopy
 
 from main import run_pipeline
-from src.output.excel_exporter import json_to_excel
+from src.output_excel.excel_exporter import json_to_excel
 
 st.set_page_config(page_title="FIR Intelligence", layout="wide")
 

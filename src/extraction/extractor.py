@@ -20,6 +20,7 @@ def safe_parse_json(text):
 def extract_fir_data(reader_text, ocr_text):
 
     prompt = build_extraction_prompt(reader_text, ocr_text)
+    print(prompt)
 
     response = call_llm(prompt)
 
